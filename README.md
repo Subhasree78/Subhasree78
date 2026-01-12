@@ -1,4 +1,4 @@
-## 👋 Hi, I’m Subhasree Sahoo  
+## 👋 Hi, I’m Subhasree Sahu
 
 🎓 Computer Science Engineering Graduate (2025 Pass-out)  
 💻 Backend / Full Stack Developer (Python)  
